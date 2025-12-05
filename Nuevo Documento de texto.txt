@@ -1,0 +1,9 @@
+añadir tareas
+eliminar tareas
+progreso de las tareas
+horario de las tareas
+
+barra de herramientas:
+	-usuarios
+	-ayuda
+	-exportar
